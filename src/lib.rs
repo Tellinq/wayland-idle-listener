@@ -128,7 +128,7 @@ mod tests {
     #[test]
     fn test_listener_creation() {
         // Basic smoke test; actual events require Wayland env
-        let handle = start_idle_listener(5, |_| {});
+        let _handle = start_idle_listener(5, |_| {});
         // Let it run briefly
         thread::sleep(std::time::Duration::from_secs(1));
     }
